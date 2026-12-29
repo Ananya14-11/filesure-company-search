@@ -31,7 +31,7 @@ npm run preview
 
 ## Deploy to Vercel
 1. Push this repository to a public GitHub repository.
-2. Import the repository at https://vercel.com/new.
+2. Import the repository at [https://vercel.com/new](https://filesure-company-search-blond.vercel.app)].
 3. Framework preset: Vite.
 4. Build command: `npm run build`.
 5. Output directory: `dist`.
